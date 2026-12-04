@@ -1,16 +1,12 @@
 {
-    "versionCode":  38,
-    "versionName":  "0.24.0-beta",
+    "versionCode":  39,
+    "versionName":  "0.24.1-beta",
     "sizeMb":  4.9,
     "notes":  [
-                  "Ranks and rank points are gone: your badge now comes from your level (Iron at Lv 1 up to Legend at Lv 45) and only ever goes up",
-                  "Quests are sized to how you really walk (your last 7 days) and pay more XP",
-                  "Nothing is ever taken away: no losses for missed quests, a broken streak or a lost duel",
-                  "Chests, streak rewards and duel wins pay XP instead of rank points",
-                  "Ranked challenges removed, the season step board and the crown stay",
-                  "How StepUp works updated"
+                  "This week\u0027s quests now drop to what you really walk right away, not only from next Monday",
+                  "Weekly targets can only go down during a week, never up"
               ],
-    "sha256":  "1540BD93BD010259A0F32EA2140A7533D49A5FDF73754C139206070D11480A40",
+    "sha256":  "7ED4B4D68EE9056D695CC8A49B9BB126184B48CF7ACA2DD42B7D00E3D6DFCB4F",
     "cert":  "83:42:20:C7:A9:91:3B:F7:CF:BC:21:94:74:7A:CE:2C:17:46:33:36:41:24:26:E0:58:2B:0A:A5:16:7A:80:10",
-    "apk":  "https://github.com/speedtestyrv/stepup/releases/download/v0.24.0-beta/StepUp-0.24.0-beta.apk"
+    "apk":  "https://github.com/speedtestyrv/stepup/releases/download/v0.24.1-beta/StepUp-0.24.1-beta.apk"
 }
